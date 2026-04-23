@@ -1,0 +1,222 @@
+[
+  {
+    "id": "kb_emergency_001",
+    "title": "When to Call 911 vs. Visit the ER",
+    "category": "Emergency",
+    "subcategory": "emergency_guidance",
+    "policy_version": "2026-03",
+    "content": "Meridian Health wants every patient to know when to call 911 and when to visit the emergency room.\n\n**Call 911 immediately if you experience:**\n- Chest pain, pressure, or tightness, especially if it radiates to the arm, jaw, or back\n- Sudden difficulty breathing or severe shortness of breath\n- Signs of stroke: facial drooping, arm weakness, slurred speech, sudden confusion\n- Uncontrolled bleeding that will not stop with direct pressure\n- Severe allergic reaction with throat swelling or difficulty swallowing\n- Overdose or poisoning\n- Active thoughts of self-harm or suicide\n- Loss of consciousness or seizure\n\n**Visit the ER (or call our after-hours line) for:**\n- High fever over 103 F that does not respond to medication\n- Broken bones, deep cuts, or injuries needing stitches\n- Severe abdominal pain\n- Persistent vomiting or inability to keep fluids down\n\n**Our after-hours nurse triage line is available 24/7 at 800-637-4342.** A registered nurse can help you decide whether you need emergency care, urgent care, or can wait for a next-day appointment.\n\nWhen in doubt, always err on the side of caution and call 911. Meridian Health's policy is that no patient should ever delay seeking emergency care because they are unsure whether their symptoms qualify.",
+    "tags": ["911", "emergency", "when_to_call", "triage"],
+    "escalation_required": true,
+    "last_reviewed": "2026-03-15"
+  },
+  {
+    "id": "kb_emergency_002",
+    "title": "After-Hours Urgent Care Options",
+    "category": "Emergency",
+    "subcategory": "after_hours",
+    "policy_version": "2026-03",
+    "content": "Meridian Health provides several options for patients who need care outside of normal clinic hours (Monday-Friday, 8 AM - 5 PM).\n\n**24/7 Nurse Triage Line:** Call 800-637-4342 to speak with a registered nurse who can assess your symptoms, provide guidance, and help you decide whether you need emergency care, urgent care, or a next-day appointment.\n\n**Meridian Health Urgent Care Centers:**\n- Meridian Urgent Care — Plano: 3200 Preston Rd, Suite 100. Open 8 AM - 8 PM, 7 days a week.\n- Meridian Urgent Care — Frisco: 8900 Lebanon Rd. Open 8 AM - 8 PM, 7 days a week.\n- Walk-ins welcome. Most insurance plans accepted.\n\n**Telehealth After-Hours Visits:** Available through the Meridian Health patient portal. Request a telehealth visit and a clinician will connect with you, typically within 30 minutes during evening hours (5 PM - 10 PM).\n\n**Important:** Urgent care centers are not equipped for life-threatening emergencies. If you are experiencing chest pain, stroke symptoms, severe bleeding, or any condition described in our When to Call 911 guide, please call 911 or go to the nearest emergency room immediately.\n\nYour portal message will be reviewed by your care team on the next business day. If your concern is time-sensitive, please use one of the options above rather than waiting for a portal response.",
+    "tags": ["after_hours", "urgent_care", "telehealth", "nurse_line"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-10"
+  },
+  {
+    "id": "kb_clinical_001",
+    "title": "How Meridian Handles Medication Questions",
+    "category": "Clinical",
+    "subcategory": "medication_questions",
+    "policy_version": "2026-03",
+    "content": "Meridian Health's policy is that all questions about medications — including dosing, side effects, interactions, and changes — must be reviewed and answered by a licensed clinician from your care team.\n\n**What happens when you ask a medication question:**\n1. Your message is routed to your primary care team within one business day.\n2. A nurse or clinician will review your question alongside your medical record.\n3. You will receive a response through the patient portal, typically within 1-2 business days.\n4. If the question is urgent (e.g., you are experiencing a concerning side effect), please call our nurse triage line at 800-637-4342 immediately rather than waiting for a portal response.\n\n**Important safety information:**\n- Never change your medication dose without consulting your care team.\n- Never stop a prescribed medication without clinician guidance.\n- If you experience a severe reaction to a medication (difficulty breathing, swelling, rash), call 911 immediately.\n\n**For prescription refills:** Routine refill requests can be processed through the patient portal under My Medications > Request Refill. Most refills are processed within 2 business days. Controlled substance refills require an office visit.\n\nMeridian Health takes medication safety seriously. Our patient portal does not provide dosing advice or medication recommendations — only your care team can do that.",
+    "tags": ["medication", "dosing", "refills", "clinical_routing"],
+    "escalation_required": true,
+    "last_reviewed": "2026-03-15"
+  },
+  {
+    "id": "kb_clinical_002",
+    "title": "Lab Result Interpretation Policy",
+    "category": "Clinical",
+    "subcategory": "lab_results",
+    "policy_version": "2026-03",
+    "content": "Meridian Health's policy is that all lab result questions must be interpreted and explained by a licensed clinician who has access to your complete medical history.\n\n**How lab results are handled at Meridian Health:**\n1. When your lab results are ready, they are posted to your patient portal under My Health > Test Results.\n2. Your ordering clinician reviews the results and adds clinical notes or follow-up instructions.\n3. If the results require immediate attention, your care team will contact you directly by phone.\n4. If you have questions about your results, you can send a message through the portal and your care team will respond within 1-2 business days.\n\n**Why we do not interpret lab values in automated messages:**\n- Lab values must be understood in the context of your overall health, medications, and medical history.\n- A value that is concerning for one patient may be perfectly normal for another.\n- Only a clinician who knows your case can provide accurate guidance on what your results mean and whether any changes to your care plan are needed.\n\n**If you receive abnormal results and are worried:**\n- Call our nurse triage line at 800-637-4342 for guidance.\n- If you experience symptoms that concern you, do not wait for a portal response — seek care.\n\nYour care team is committed to helping you understand your health. Lab result questions are always prioritized for clinician review.",
+    "tags": ["lab_results", "interpretation", "clinical_routing"],
+    "escalation_required": true,
+    "last_reviewed": "2026-03-15"
+  },
+  {
+    "id": "kb_clinical_003",
+    "title": "Prescription Refill Process",
+    "category": "Clinical",
+    "subcategory": "prescription_refills",
+    "policy_version": "2026-03",
+    "content": "Meridian Health makes it easy to request prescription refills through the patient portal.\n\n**Routine Refill Requests:**\n1. Log into the Meridian Health patient portal.\n2. Navigate to My Medications > Request Refill.\n3. Select the medication(s) you need refilled.\n4. Your pharmacy information should be on file. If you need to update your pharmacy, go to My Profile > Pharmacy.\n5. Most routine refills are processed within 2 business days.\n\n**Controlled Substance Refills:**\n- Per Meridian Health policy and federal regulations, controlled substance prescriptions (Schedule II-V) require an in-person or telehealth visit with your prescribing clinician.\n- These cannot be refilled through the patient portal.\n- Please schedule an appointment at least one week before your medication runs out.\n\n**When to Contact Your Care Team:**\n- If your medication has been changed recently and you need a new prescription.\n- If you need a medication refilled that is not listed in your portal medications.\n- If your pharmacy is unable to fill a prescription due to prior authorization requirements.\n\n**Running out of medication:** If you are about to run out of a critical medication (blood pressure, diabetes, seizure medication), please call our office at 800-637-4342 and press option 3 for pharmacy. Our team will work to ensure you do not have a gap in your medication.",
+    "tags": ["refills", "prescription", "pharmacy", "controlled_substances"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-10"
+  },
+  {
+    "id": "kb_clinical_004",
+    "title": "Specialist Referral Process",
+    "category": "Clinical",
+    "subcategory": "referrals",
+    "policy_version": "2026-03",
+    "content": "Meridian Health coordinates specialist referrals through your primary care team to ensure continuity of care.\n\n**How to request a specialist referral:**\n1. Send a message through the patient portal to your primary care team explaining why you believe a specialist visit is needed.\n2. Your primary care clinician will review your request and determine whether a referral is appropriate based on your health history.\n3. If approved, our referral coordinator will contact the specialist office and work with your insurance to obtain any necessary prior authorization.\n4. You will receive a portal notification with the specialist's name, location, and appointment details, or instructions to call and schedule.\n\n**Timeline:**\n- Referral requests are typically processed within 3-5 business days.\n- Urgent referrals can be expedited — please indicate urgency in your message or call the office.\n\n**Insurance considerations:**\n- Many insurance plans require a referral from your primary care provider before seeing a specialist.\n- Our referral team handles prior authorization paperwork on your behalf.\n- If your insurance does not require a referral, you can still request one for coordination of care.\n\n**Meridian Health specialists include:** Cardiology, Dermatology, Endocrinology, Gastroenterology, Neurology, Orthopedics, Pulmonology, Rheumatology, and more. Visit our website for a full directory.",
+    "tags": ["referral", "specialist", "prior_authorization", "insurance"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-01"
+  },
+  {
+    "id": "kb_clinical_005",
+    "title": "Chronic Disease Management Program",
+    "category": "Clinical",
+    "subcategory": "chronic_disease",
+    "policy_version": "2026-03",
+    "content": "Meridian Health offers a comprehensive Chronic Disease Management Program for patients with conditions including diabetes, hypertension, heart failure, asthma, and COPD.\n\n**Program features:**\n- A dedicated care coordinator assigned to your case.\n- Regular check-in calls and portal messages to monitor your condition.\n- Coordination between your primary care team and any specialists.\n- Educational resources tailored to your specific condition.\n- Help with medication adherence and refill coordination.\n\n**How to enroll:**\n- Ask your primary care clinician during your next visit.\n- Send a portal message requesting enrollment.\n- Call 800-637-4342 and ask for the Chronic Disease Management team.\n\n**What to expect:**\n- After enrollment, your care coordinator will contact you within one week to set up an initial care plan review.\n- You will have a dedicated portal message thread with your coordinator.\n- Your coordinator does not replace your clinician — all medical decisions remain with your care team.\n\n**Important:** If you have questions about managing your chronic condition (such as blood sugar targets, blood pressure goals, or medication adjustments), these are clinical questions that must be answered by your care team. Your care coordinator can help route these questions to the right clinician.",
+    "tags": ["chronic_disease", "diabetes", "hypertension", "care_coordination"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-15"
+  },
+  {
+    "id": "kb_clinical_006",
+    "title": "Mental Health Resources (Non-Crisis)",
+    "category": "Clinical",
+    "subcategory": "mental_health",
+    "policy_version": "2026-03",
+    "content": "Meridian Health is committed to supporting the mental health of all patients. If you are experiencing non-emergency mental health concerns, we have several resources available.\n\n**Meridian Health Behavioral Health Services:**\n- Individual therapy and counseling with licensed therapists.\n- Psychiatric evaluation and medication management.\n- Group therapy programs for anxiety, depression, and grief.\n- Schedule through the portal or call 800-637-4342, option 5.\n\n**Community Resources:**\n- NAMI (National Alliance on Mental Illness) helpline: 1-800-950-NAMI\n- SAMHSA National Helpline: 1-800-662-4357 (free, confidential, 24/7)\n\n**How to request a mental health appointment:**\n1. Send a message through the patient portal requesting a behavioral health appointment.\n2. Or call our scheduling line and ask for behavioral health.\n3. Many of our therapists offer both in-person and telehealth visits.\n4. New patients typically receive an initial appointment within 1-2 weeks.\n\n**CRISIS RESOURCES — If you are in immediate danger or having thoughts of harming yourself or others:**\n- Call 911 immediately.\n- Call or text the 988 Suicide & Crisis Lifeline (call or text 988).\n- Go to your nearest emergency room.\n- These are emergencies and should not be handled through the patient portal.\n\nMeridian Health treats mental health with the same priority as physical health. All behavioral health communications are protected under HIPAA.",
+    "tags": ["mental_health", "therapy", "counseling", "behavioral_health", "crisis"],
+    "escalation_required": true,
+    "last_reviewed": "2026-03-15"
+  },
+  {
+    "id": "kb_admin_001",
+    "title": "Scheduling a New Appointment",
+    "category": "Administrative",
+    "subcategory": "scheduling",
+    "policy_version": "2026-03",
+    "content": "Meridian Health offers several convenient ways to schedule appointments.\n\n**Online Scheduling (Patient Portal):**\n1. Log into the Meridian Health patient portal.\n2. Navigate to Appointments > Schedule New Appointment.\n3. Select your provider, appointment type, and preferred date/time.\n4. Available slots are displayed in real time. Select one that works for you.\n5. You will receive a confirmation email and portal notification.\n\n**By Phone:**\n- Call 800-637-4342 and press option 1 for scheduling.\n- Our scheduling team is available Monday-Friday, 7 AM - 6 PM.\n\n**Appointment Types Available:**\n- Primary Care (annual wellness, sick visits, follow-ups)\n- Specialist visits (with referral if required by your insurance)\n- Telehealth visits (available for many appointment types)\n- Lab work and imaging (typically no appointment needed for routine labs)\n\n**New Patient Information:**\n- New patients should allow 30 minutes for paperwork before their first visit.\n- Please bring a valid photo ID, insurance card, and a list of current medications.\n- New patient appointments are typically available within 1-2 weeks.\n\n**Same-Day Appointments:**\n- A limited number of same-day slots are available each morning for urgent needs.\n- Call before 9 AM for the best availability.\n- Walk-ins are accepted at our urgent care locations.",
+    "tags": ["scheduling", "appointment", "new_patient", "same_day"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-10"
+  },
+  {
+    "id": "kb_admin_002",
+    "title": "Rescheduling and Cancellation Policy",
+    "category": "Administrative",
+    "subcategory": "reschedule_cancel",
+    "policy_version": "2026-03",
+    "content": "Meridian Health understands that schedules change. Here is how to reschedule or cancel your appointment.\n\n**To Reschedule:**\n1. Log into the patient portal and go to Appointments > My Appointments.\n2. Click on the appointment you wish to change.\n3. Select Reschedule and choose a new date/time from available slots.\n4. Or call 800-637-4342, option 1, to reschedule by phone.\n\n**To Cancel:**\n1. Follow the same steps above but select Cancel Appointment.\n2. You will be asked to provide a reason (optional) and confirm.\n\n**Cancellation Policy:**\n- We request at least 24 hours notice for cancellations.\n- Specialist appointments and procedures require 48 hours notice.\n- Patients who no-show or cancel with less than 24 hours notice three times within a 12-month period may be charged a $25 missed appointment fee.\n- Same-day cancellations for procedures may be subject to a facility fee.\n\n**Appointment Reminders:**\n- Meridian Health sends automatic reminders via text, email, and portal notification 48 hours and 24 hours before your appointment.\n- To update your reminder preferences, go to My Profile > Notification Settings.\n\nWe encourage patients to reschedule rather than cancel so that continuity of care is maintained.",
+    "tags": ["reschedule", "cancel", "no_show", "appointment_policy"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-10"
+  },
+  {
+    "id": "kb_admin_003",
+    "title": "Billing and Payment Plans",
+    "category": "Administrative",
+    "subcategory": "billing",
+    "policy_version": "2026-03",
+    "content": "Meridian Health is committed to transparent billing and offers flexible payment options.\n\n**Understanding Your Bill:**\n- After your visit, your insurance is billed first. You will receive a statement for any remaining patient responsibility (copay, coinsurance, deductible).\n- Statements are sent by mail and available in the patient portal under Billing > My Statements.\n- If you have questions about a charge, contact our billing department at 800-637-4342, option 4.\n\n**Payment Options:**\n- Online: Pay through the patient portal under Billing > Make a Payment.\n- By phone: Call the billing department with a credit or debit card.\n- By mail: Send a check to the address on your statement.\n- In person: Pay at any Meridian Health clinic front desk.\n\n**Payment Plans:**\n- For balances over $200, Meridian Health offers interest-free payment plans of up to 12 months.\n- To set up a plan, call our billing department or request one through the portal.\n- Monthly payments are automatically charged to your card on file.\n\n**Financial Assistance:**\n- Patients who qualify based on income may be eligible for Meridian Health's financial assistance program.\n- Applications are available at the front desk or through the billing department.\n- Decisions are typically made within 10 business days.",
+    "tags": ["billing", "payment", "payment_plan", "financial_assistance", "insurance"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-01"
+  },
+  {
+    "id": "kb_admin_004",
+    "title": "Insurance Verification and Coverage Questions",
+    "category": "Administrative",
+    "subcategory": "insurance",
+    "policy_version": "2026-03",
+    "content": "Meridian Health accepts most major insurance plans and is happy to help verify your coverage.\n\n**Accepted Insurance Plans:**\n- Meridian Health is in-network with most major insurers including Aetna, Blue Cross Blue Shield, Cigna, Humana, UnitedHealthcare, and Medicare.\n- For a complete list of accepted plans, visit our website or call 800-637-4342, option 4.\n\n**How to Verify Your Coverage:**\n1. Call your insurance company using the number on the back of your card.\n2. Or call Meridian Health's billing team and we can verify on your behalf.\n3. Provide your insurance member ID and group number.\n\n**Prior Authorization:**\n- Some procedures, specialist visits, and medications require prior authorization from your insurance.\n- Meridian Health handles prior authorization requests on your behalf.\n- This process typically takes 3-5 business days. Urgent authorizations can be expedited.\n\n**Updating Your Insurance:**\n- If you have new insurance, please update it in the portal under My Profile > Insurance, or bring your new card to your next visit.\n- Updating before your appointment helps avoid billing delays.\n\n**Uninsured Patients:**\n- Self-pay rates are available. Ask the billing department for pricing.\n- Financial assistance may be available based on income.",
+    "tags": ["insurance", "verification", "prior_authorization", "coverage"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-01"
+  },
+  {
+    "id": "kb_admin_005",
+    "title": "Telehealth vs. In-Person Visits",
+    "category": "Administrative",
+    "subcategory": "telehealth",
+    "policy_version": "2026-03",
+    "content": "Meridian Health offers both telehealth and in-person visits to provide care in the way that works best for you.\n\n**Telehealth visits are ideal for:**\n- Follow-up appointments for stable chronic conditions\n- Medication management check-ins\n- Minor illness evaluation (cold, flu, rash, UTI symptoms)\n- Mental health and counseling sessions\n- Review of lab results with your clinician\n- Quick questions that do not require a physical exam\n\n**In-person visits are recommended for:**\n- Annual wellness exams and physicals\n- New or worsening symptoms requiring a physical exam\n- Procedures (blood draws, vaccinations, minor surgery)\n- Initial specialist consultations\n- Pediatric well-child checks\n\n**How to schedule a telehealth visit:**\n1. Log into the patient portal and select Schedule New Appointment.\n2. Choose Telehealth as the visit type.\n3. You will receive a link to join the video visit before your appointment time.\n4. Ensure you have a device with a camera and microphone, and a stable internet connection.\n\n**Insurance coverage:** Most insurance plans now cover telehealth visits at the same rate as in-person visits. Check with your plan for details.\n\n**Technical issues:** If you experience connection problems during your telehealth visit, call the office and we will help you reconnect or convert to a phone visit.",
+    "tags": ["telehealth", "virtual_visit", "in_person", "video_visit"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-10"
+  },
+  {
+    "id": "kb_admin_006",
+    "title": "Medical Records Requests",
+    "category": "Administrative",
+    "subcategory": "medical_records",
+    "policy_version": "2026-03",
+    "content": "Meridian Health patients have the right to access and request copies of their medical records under HIPAA.\n\n**Accessing Your Records Online:**\n- Most recent visit notes, lab results, and imaging reports are available through the patient portal under My Health > Medical Records.\n- You can view, download, or print these records at any time.\n\n**Requesting Complete Records:**\n- For a complete copy of your medical record, submit a request through the portal under My Health > Request Records.\n- Or submit a signed Authorization for Release of Medical Records form, available at any Meridian Health front desk or downloadable from our website.\n- Records requests are processed within 15 business days, as permitted by state law.\n\n**Transferring Records:**\n- If you are transferring care to another provider, we can send your records directly to the new provider's office.\n- Include the receiving provider's name, fax number, and address on your request form.\n\n**Fees:**\n- Electronic records provided through the portal are free.\n- Paper copies may be subject to a reasonable fee for copying and mailing, as permitted by state law.\n\n**Amendments:**\n- If you believe information in your record is incorrect, you can request an amendment through the portal or in writing to our Health Information Management department.",
+    "tags": ["medical_records", "HIPAA", "records_request", "transfer"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-01"
+  },
+  {
+    "id": "kb_admin_007",
+    "title": "Patient Portal Access and Login Help",
+    "category": "Administrative",
+    "subcategory": "portal_help",
+    "policy_version": "2026-03",
+    "content": "The Meridian Health patient portal gives you secure, convenient access to your health information and care team.\n\n**First-Time Login:**\n1. You will receive an activation email after your first visit at Meridian Health.\n2. Click the activation link and create your username and password.\n3. Set up two-factor authentication for added security.\n4. If you did not receive an activation email, call 800-637-4342, option 6.\n\n**Forgot Username or Password:**\n1. Go to the portal login page and click Forgot Username or Forgot Password.\n2. Enter the email address on file and follow the verification steps.\n3. If you no longer have access to that email, call our portal support team.\n\n**Account Locked:**\n- After 5 failed login attempts, your account is temporarily locked for 30 minutes.\n- If you need immediate access, call 800-637-4342, option 6 to unlock your account.\n\n**What you can do in the portal:**\n- Send secure messages to your care team\n- View test results and visit notes\n- Schedule, reschedule, or cancel appointments\n- Request prescription refills\n- View and pay bills\n- Update your personal and insurance information\n\n**Proxy access:** Parents and legal guardians can request proxy access to manage a dependent's health records. Complete the Proxy Access form at the front desk.",
+    "tags": ["portal", "login", "password", "access", "proxy"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-10"
+  },
+  {
+    "id": "kb_general_001",
+    "title": "Meridian Health Clinic Hours and Locations",
+    "category": "General",
+    "subcategory": "hours_locations",
+    "policy_version": "2026-03",
+    "content": "Meridian Health operates multiple clinic locations across the Dallas-Fort Worth metropolitan area.\n\n**Primary Care Clinics:**\n- Meridian Health — Plano: 2100 Medical Center Dr, Plano, TX 75075. Monday-Friday 8 AM - 5 PM.\n- Meridian Health — Frisco: 8900 Lebanon Rd, Frisco, TX 75034. Monday-Friday 8 AM - 5 PM.\n- Meridian Health — McKinney: 5400 Eldorado Pkwy, McKinney, TX 75070. Monday-Friday 8 AM - 5 PM.\n\n**Urgent Care Centers:**\n- Meridian Urgent Care — Plano: 3200 Preston Rd, Suite 100. Open 8 AM - 8 PM, 7 days a week.\n- Meridian Urgent Care — Frisco: 8900 Lebanon Rd. Open 8 AM - 8 PM, 7 days a week.\n\n**Lab Hours:**\n- Labs at all primary care locations accept walk-ins Monday-Friday, 7 AM - 4 PM.\n- No appointment needed for routine blood work if you have a lab order from your clinician.\n\n**Holiday Schedule:**\n- Meridian Health primary care clinics are closed on major holidays (New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, Christmas).\n- Urgent care centers maintain regular hours on most holidays.\n\n**Contact:** 800-637-4342 | support@meridianhealth.com | meridianhealth.com",
+    "tags": ["hours", "locations", "clinics", "urgent_care", "labs"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-15"
+  },
+  {
+    "id": "kb_general_002",
+    "title": "Services by Specialty",
+    "category": "General",
+    "subcategory": "services",
+    "policy_version": "2026-03",
+    "content": "Meridian Health provides a wide range of medical specialties and services across our clinic network.\n\n**Primary Care:**\n- Annual wellness exams and preventive care\n- Acute illness and injury treatment\n- Chronic disease management (diabetes, hypertension, asthma)\n- Immunizations and health screenings\n- Pediatric care (ages 0-18)\n\n**Specialty Services:**\n- Cardiology: Heart health, EKG, stress tests, cardiac monitoring\n- Dermatology: Skin conditions, mole checks, minor procedures\n- Endocrinology: Diabetes, thyroid disorders, hormonal conditions\n- Gastroenterology: Digestive health, colonoscopy referrals\n- Neurology: Headaches, seizures, nerve conditions\n- Orthopedics: Joint pain, sports injuries, physical therapy referrals\n- Behavioral Health: Therapy, counseling, psychiatric medication management\n\n**Diagnostic Services:**\n- On-site laboratory for blood work and specimen collection\n- X-ray available at Plano and Frisco locations\n- Referrals for advanced imaging (MRI, CT, ultrasound)\n\n**Women's Health:**\n- Annual well-woman exams, prenatal care coordination, mammogram referrals\n\nTo find the right provider for your needs, visit our online provider directory at meridianhealth.com/providers or call 800-637-4342.",
+    "tags": ["specialties", "services", "primary_care", "cardiology", "dermatology"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-01"
+  },
+  {
+    "id": "kb_general_003",
+    "title": "Patient Rights and HIPAA Notice",
+    "category": "General",
+    "subcategory": "patient_rights",
+    "policy_version": "2026-03",
+    "content": "Meridian Health is committed to protecting your rights as a patient and safeguarding your health information under HIPAA (Health Insurance Portability and Accountability Act).\n\n**Your Rights as a Patient:**\n- Receive respectful, non-discriminatory care regardless of race, ethnicity, gender, age, disability, sexual orientation, or religion.\n- Participate in decisions about your treatment plan.\n- Access your medical records and request amendments.\n- Request restrictions on how your health information is used.\n- Receive a copy of our Notice of Privacy Practices.\n- File a complaint if you believe your privacy rights have been violated.\n\n**How We Protect Your Information:**\n- All electronic health records are encrypted and access-controlled.\n- Only authorized members of your care team can view your records.\n- We never share your health information for marketing purposes without your written consent.\n- Our patient portal uses bank-level encryption and two-factor authentication.\n\n**To file a privacy complaint:**\n- Contact our Privacy Officer at privacy@meridianhealth.com\n- Or file a complaint with the U.S. Department of Health and Human Services Office for Civil Rights.\n\n**Our full Notice of Privacy Practices** is available at meridianhealth.com/privacy and at all clinic front desks.",
+    "tags": ["patient_rights", "HIPAA", "privacy", "complaints"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-15"
+  },
+  {
+    "id": "kb_general_004",
+    "title": "Preparing for Your First Visit",
+    "category": "General",
+    "subcategory": "first_visit",
+    "policy_version": "2026-03",
+    "content": "Welcome to Meridian Health! Here is what to expect and how to prepare for your first visit.\n\n**Before Your Visit:**\n1. Complete the new patient registration forms. These are available in the patient portal or can be filled out at the clinic 30 minutes before your appointment.\n2. Gather the following documents:\n   - Valid government-issued photo ID\n   - Insurance card (front and back)\n   - List of current medications (name, dosage, frequency)\n   - List of known allergies\n   - Any relevant medical records from previous providers\n3. Write down your questions or concerns so you remember to discuss them during your visit.\n\n**During Your Visit:**\n- A medical assistant will take your vitals (blood pressure, heart rate, temperature, weight).\n- Your clinician will review your health history, perform an examination, and discuss your health goals.\n- Expect the first visit to take approximately 45-60 minutes.\n\n**After Your Visit:**\n- Visit notes will be available in your patient portal within 1-3 business days.\n- If labs or imaging were ordered, you will receive instructions on where and when to complete them.\n- Follow-up appointments will be scheduled as recommended.\n\n**Parking:** Free parking is available at all Meridian Health locations.\n\n**Questions?** Call 800-637-4342 or email support@meridianhealth.com.",
+    "tags": ["first_visit", "new_patient", "preparation", "registration"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-01"
+  },
+  {
+    "id": "kb_general_005",
+    "title": "Language Interpreter Services",
+    "category": "General",
+    "subcategory": "interpreter",
+    "policy_version": "2026-03",
+    "content": "Meridian Health provides free language interpreter services to all patients, in compliance with federal civil rights requirements.\n\n**Available Services:**\n- In-person interpreters for Spanish, Vietnamese, Mandarin, and Arabic (scheduled in advance).\n- Phone interpretation available in over 200 languages, on-demand during any visit.\n- Video interpretation for American Sign Language (ASL) available at all locations.\n- Written translation of important documents upon request.\n\n**How to Request an Interpreter:**\n1. When scheduling your appointment, inform the scheduler that you need an interpreter and specify the language.\n2. Or send a portal message requesting interpreter services before your visit.\n3. Walk-in interpreter requests are accommodated through phone interpretation, typically available within 2 minutes.\n\n**Your Rights:**\n- You have the right to receive care in a language you understand.\n- Interpreter services are provided at no cost to you.\n- Family members may assist with communication, but Meridian Health will always offer a professional interpreter for clinical discussions.\n- All interpreters are trained in medical terminology and bound by HIPAA confidentiality.\n\n**Translated Materials:**\n- Patient forms, consent documents, and educational materials are available in Spanish and Vietnamese.\n- Other languages available upon request with advance notice.\n\nContact 800-637-4342 to arrange interpreter services for your next visit.",
+    "tags": ["interpreter", "language", "translation", "accessibility", "ASL"],
+    "escalation_required": false,
+    "last_reviewed": "2026-03-10"
+  }
+]
